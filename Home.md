@@ -27,6 +27,6 @@ To realize that example, you need:
   * [Arduino_STM32](https://github.com/rogerclarkmelbourne/Arduino_STM32) - installed over Arduino IDE;
   * [STM32duino-bootloader](https://github.com/rogerclarkmelbourne/STM32duino-bootloader) - bootloaders thats make STM32 boards flashable by Arduino IDE, see [instruction](https://github.com/rogerclarkmelbourne/Arduino_STM32/wiki/Uploading).
 
-Great thanks for:
-  * [rogerclarkmelbourne](https://github.com/rogerclarkmelbourne) - Awesome work to enable cheap STM32 boards on Arduino;
+Great thanks to:
+  * [Roger Clark](https://github.com/rogerclarkmelbourne) - for awesome work to enable cheap STM32 boards on Arduino;
   
